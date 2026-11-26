@@ -14,6 +14,12 @@ O que cada um faz está descrito como o README deles promete, então lê o READM
 - **Ponytail**: faz a IA escrever o mínimo de código que resolve.
   https://github.com/DietrichGebert/ponytail
 
+## canal sem rosto: vídeo curto a partir de um tema
+
+- **MoneyPrinterTurbo**: você dá um tema e ele gera o vídeo curto (roteiro, imagens, narração, legenda e música), segundo o README. Precisa conectar uma IA pra escrever o roteiro e uma chave grátis de banco de imagens. Lê a parte de instalação: tem pacote pronto pra Windows.
+  https://github.com/harry0703/MoneyPrinterTurbo
+- Dica do vídeo: cem vídeos iguais não pagam. Cada vídeo precisa de cara própria (personagem, roteiro com história).
+
 ## pra tela parar de ter cara de IA
 
 - **unslop**: regras pra IA não gerar interface com cara de template.
